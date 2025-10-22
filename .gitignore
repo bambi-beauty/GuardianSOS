@@ -36,6 +36,10 @@ yarn-error.*
 # typescript
 *.tsbuildinfo
 
+<<<<<<< HEAD
 # generated native folders
 /ios
 /android
+=======
+app-example
+>>>>>>> cef60adfe55ec8b213d3b4209ae1e44c4781d4fd
